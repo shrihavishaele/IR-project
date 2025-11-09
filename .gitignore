@@ -6,6 +6,9 @@ venv/
 __pycache__/
 *.pyc
 
+
+*.json
+
 # OS/IDE stuff
 .DS_Store
 .idea/
