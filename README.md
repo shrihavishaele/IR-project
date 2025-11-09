@@ -68,7 +68,7 @@ Returns top documents using BM25 baseline.
 ## Team handoff
 
 - **Person 2 (Yasin):** use `inverted_index.pkl`, `term_stats.json`, `doc_stats.json` to implement TF‑IDF (cosine) and BM25 officially.
-- **Person 3 (Varun):** evaluation code can consume `quick_query.py` output format to prototype; later switch to Person 2 APIs.
+- **Person 3 (Sai Varun):** evaluation code can consume `quick_query.py` output format to prototype; later switch to Person 2 APIs.
 - **Person 4 (Megha):** the Gradio UI can call an indexing service that exposes load+query via these artifacts.
 
 ---
