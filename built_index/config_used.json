@@ -1,0 +1,16 @@
+{
+  "lowercase": true,
+  "remove_punct": true,
+  "remove_digits": false,
+  "remove_stopwords": true,
+  "use_stemming": true,
+  "use_lemmatize": false,
+  "keep_positions": false,
+  "min_token_len": 2,
+  "max_token_len": 40,
+  "input_path": "./news.json",
+  "output_dir": "./built_index",
+  "bm25_k1": 1.2,
+  "bm25_b": 0.75,
+  "random_seed": 1337
+}
